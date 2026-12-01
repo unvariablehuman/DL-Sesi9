@@ -1,6 +1,6 @@
 # Daily PM2.5 Forecasting in Jakarta with LSTM
 
-**Sabrina Arfanindia Devi** — 2802448755
+**Sabrina Arfanindia Devi** — 2802448755 </br>
 Deep Learning, GSLC Session 9: RNN and LSTM Practice
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/unvariablehuman/DL-Sesi9/blob/main/prediksi_PM25_Jakarta.ipynb)
