@@ -175,6 +175,9 @@ Based on the validation set, **LSTM multivariate without calendar** is selected 
 | LSTM multivariate without calendar | 12.19 | 14.95 | 15.06 | 0.231 |
 
 MAE and RMSE are in µg/m³.
+![Actual vs predicted PM2.5 on the test set](Images%20Sample/scatter_test.png)
+
+The univariate LSTM stays closest to the diagonal line. Both multivariate models compress their predictions into a narrower range (about 70–105 µg/m³), overestimating clean days and underestimating highly polluted days. All models underestimate days above 120 µg/m³.
 
 **Variation across seeds (test MAE):**
 
