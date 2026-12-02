@@ -3,7 +3,7 @@
 **Sabrina Arfanindia Devi** — 2802448755 </br>
 Deep Learning, GSLC Session 9: RNN and LSTM Practice
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/unvariablehuman/DL-Sesi9/blob/main/prediksi_PM25_Jakarta.ipynb)
+[![Open In Colab](https://colab.research.google.com/drive/111PdeR8uENo16uHJ76dO1McOXDFh40DF?usp=sharing)
 
 ---
 
